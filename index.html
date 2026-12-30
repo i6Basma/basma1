@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <title>نموذج التسجيل</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>نموذج التسجيل</h2>
+    <form id="registerForm">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">البريد الإلكتروني:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="password">كلمة المرور:</label>
+      <input type="password" id="password" name="password" required>
+
+      <label for="confirmPassword">تأكيد كلمة المرور:</label>
+      <input type="password" id="confirmPassword" name="confirmPassword" required>
+
+      <label for="gender">الجنس:</label>
+      <select id="gender" name="gender" required>
+        <option value="">اختر</option>
+        <option value="ذكر">ذكر</option>
+        <option value="أنثى">أنثى</option>
+      </select>
+
+      <label for="country">الدولة:</label>
+      <input type="text" id="country" name="country" required>
+
+      <label for="note">ملاحظات:</label>
+      <textarea id="note" name="note" rows="4" required></textarea>
+
+      <label for="image">تحميل صورة:</label>
+      <input type="file" id="image" name="image" accept=".jpeg,.bmp,.gif,.png,.svg" required>
+
+      <label class="agree-box">
+        <input type="checkbox" id="agree"> أوافق على الشروط والأحكام
+      </label>
+
+      <div class="buttons">
+        <button type="submit">إرسال</button>
+        <button type="reset">إعادة تعيين</button>
+      </div>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
